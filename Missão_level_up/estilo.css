@@ -1,0 +1,84 @@
+/*css do index.html*/
+
+*{
+    font-size: medium;
+}
+.inicio {
+    font-size: 30px;
+    font-family: Verdana;
+}
+
+#titulo1 {
+    font-size: 50px;
+    font-family: Verdana;
+}
+.paragrafo {
+    font-size: 25px;
+    line-height: 0;
+}
+.linguagem {
+    height: 300px;
+    width: 390px;
+
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+body {
+    text-align: center;
+}
+
+/*css do jornada.html*/
+
+.objeto img {
+    border-radius: 50%;
+    height: 100px;
+    width: 95px;
+    margin: 0px 0px 0px 0px ;
+}
+.caveira {
+    border: 0px 0px 0px 0px ;
+    padding: 0px 0px 0px 0px ;
+    margin: 100px 0px 0px 0px ;
+    color: aliceblue;
+}
+
+body {
+    text-align: center;
+    background-image: url(imagens/fundo.jpg);
+    background-size: cover ;
+    background-repeat: no-repeat ;
+    
+}
+
+/*css do card.html*/
+
+.foto {
+    flex-direction: column;
+}
+
+
+/*.acessibilidade.html*/
+.acessibilidade img {
+    border-radius:50%;
+    height: 100px;
+    width: 85px;
+    float: left;
+    margin: 10px 0px 0px 200px ;
+    
+
+}
+
+/*.revisão.html*/
+
+.revisão img {
+    border-radius:50%;
+    height: 100px;
+    width: 85px;
+    float: left;
+    margin: 10px 0px 0px 200px ;
+}

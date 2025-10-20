@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS</title>
+</head>
+<body>
+    <H1>O que é CSS?</H1>
+    <P>Abreviatura para "Cascadind style sheets". Em português "Folhas de estilo em cascata. Ele é uma linguagem usada para estilização de páginas HTML, ou seja: ele é responsável pelas cores, tamanho de texto, posição, espaçamento e a organização visual do site.</P>
+    <p>O css é formado por regras, que tem o seletor + propriedade + valor:</p>
+    <img src="imagens/basico_cascata.png">
+    <ul>
+        <li><b>Seletor:</b> elemento html escolhido.</li>
+        <li><b>Propriedade:</b> define o que será mudado: cor, tamanho, etc.</li>
+        <li><b>Valor:</b> define o novo estilo</li>
+    </ul>
+    <p>Obs: as {} servem para delimitar o bloco de regras que pertence a um seletor. O (:) é usado depois de uma propriedade para separar ela de seu valor. Já o (;) separa cada declaração(instrução que diz ao navegador como estilizar um elemneto, de forma direta: propriedade + valor) dentro das chaves</p>
+
+    <h2>Tipos de estilização:</h2>
+    <p><b>CSS INLINE:</b></p>
+    <img src="imagens/CSS_INLINE.png">
+    <P><B>Diretamente dentro da tag HTML</B>  com o atributo (informação extra que você pode colocar dentro de uma tag) "style". Logo após, coloca-se a propriedade e o valor.</P>
+
+    <p><b>CSS INTERNO:</b></p>
+    <img src="imagens/IMG.INTERNO.jpeg">
+    <P>Aqui, será colocado uma tag de estilização em &lt;head:&gt;, chamada "style", dentro dela será colocado os seletores, propriedades e valores. </P>
+
+    <p><b>CSS EXTERNO:</b></p>
+    <img src="imagens/EXTERNO.png">
+    <P>Aqui, cria-se um arquivo "style.css" (.css: para indicar que é um arquivo de estilização) e ligue ao html. Use a tag &lt;link:&gt;.</P>
+    <p><b>obs: (rel="stylesheet") diz que este arquivo é uma folha de estilo css. (href="style.css") diz o local onde se encontra o arquivo</b></p>
+
+    <p>É importante relembrar que há uma hierarquia de prioridade a ser seguida nos três tipos de estilização. E isso significa que quanto mais especifica for a estilização, mais ênfase o navegador dará pra ela. Sendo assim: css inline &gt; css interno &gt; css externo.</p>
+
+    <a href="jornada.html">voltar ao início</a>
+
+
+</body>
+</html>
